@@ -1,0 +1,5 @@
+listen: ":51820"
+
+tun: "tun0"
+
+key: "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
